@@ -11,7 +11,7 @@ import random
 nombres = list(range(1, 101))
 random.shuffle(nombres)
 
-#initialiser le nombre max de nombre par case
+#initialiser le nombre max de nombres par case
 cases = {
     'A': [],
     'B': [],
@@ -30,10 +30,10 @@ for nombre_tire in nombres:
         if len(contenu) < CAPACITE_MAX
     ]
     
-#place le nombre aléatoirement dans une case
+#placer le nombre aléatoirement dans une case
     case_choisie = random.choice(cases_disponibles)
     cases[case_choisie].append(nombre_tire)
 
-#affiche dans la console les tableaux
+#afficher dans la console les tableaux
 for nom_case, contenu in cases.items():
     print(f"Case {nom_case} ({len(contenu)}/20 nombres) : {sorted(contenu)}")

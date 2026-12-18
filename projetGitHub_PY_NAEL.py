@@ -30,7 +30,7 @@ for nombre_tire in nombres:
         if len(contenu) < CAPACITE_MAX
     ]
     
-#placer le nombre aléatoirement dans une case
+#placer le nombre aléatoirement dans une des 5 cases
     case_choisie = random.choice(cases_disponibles)
     cases[case_choisie].append(nombre_tire)
 

@@ -18,7 +18,7 @@ On conclut le programme sur un affichage croissant des nombres contenus dans cha
 
 Fonctionnalités réalisées
 
-Création des nombres entiers de 1 à 98 : range().
+Création des nombres entiers de 1 à 100 : range().
 Mélange aléatoire de la liste : utilisation de random.shuffle().
 Gestion des cases : stockage des nombres dans un dictionnaire contenant cinq listes, de A à E.
 Répartition aléatoire pour chaque nombre : sélection d'une case contenant moins de 20 nombres, avec random.choice().
@@ -29,3 +29,14 @@ La répartition change à chaque exécution et n'est pas nécessairement équili
 
 
 
+Technologies utilisées
+
+Le langage de programmation utilisé afin d'effectuer ce projet est la version 3.13 de Python. 
+Dans le code, le module random a été utiliser, afin de mélanger les nombres de la liste et choisir la case aléatoirement, ainsi que des listes et des dictionnaires, aucune bibliothèque externe n'a été nécessaire pour ce projet. 
+Afin d'héberger le projet et pouvoir collaborer efficacement, Git et GitHub ont été utiliser.
+
+
+
+Exécution du programme
+
+Afin de lancer le programme, il faut ouvrir un terminal et exécuter la commande 'python projetGitHub_PY_NAEL.py. Lorsqu'il est exécuté, le programme affiche les cinq cases, le nombre de valeurs qu'elles contiennent et les nombres attribués.
